@@ -57,11 +57,12 @@ img {
 }
 
 .alsomargo {
-    margin-bottom: 20px;
+    margin-bottom: 100px;
 }
 
 .clear {
     clear: both;
+    margin-bottom: 100px;
 }
 
 .right {
@@ -78,4 +79,19 @@ img {
 
 div div {
     padding: 50px;
+}
+
+.clear-nomargin {
+    clear: both;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
+
+.kozepre {
+    text-align: center;
 }
