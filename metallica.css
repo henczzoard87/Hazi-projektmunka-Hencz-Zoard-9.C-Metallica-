@@ -1,6 +1,8 @@
 body {
-     background-image: url(https://i.pinimg.com/1200x/1b/e9/ff/1be9ff55992d6fb4699c20ccaef1fafe.jpg);
-     background-size: cover;
+    background-image: url(https://i.pinimg.com/1200x/1b/e9/ff/1be9ff55992d6fb4699c20ccaef1fafe.jpg);
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
 }
 
 h1 {
@@ -8,16 +10,21 @@ h1 {
     text-align: center;
     font-weight: bold;
     font-style: italic;
-    font-size: 40px;
+    font-size: 46px;
 }
 
 p {
     color: white;
     text-align: justify;
+    font-size: 18px;
+    line-height: 1.5;
 }
 
 img {
-    height: 250px;
+    width: 360px;
+    height: 230px;
+    object-fit: cover;
+    border: 3px solid red;
 }
 
 .piros {
@@ -35,25 +42,19 @@ img {
     color: white;
     font-weight: bold;
     font-style: italic;
-    font-size: 20px;
-}
-
-.gitar {
-    height: 125px;
-}
-
-#spotify-image {
-    height: 125px;
+    font-size: 22px;
 }
 
 .balra {
     float: left;
-    padding: 20px;
+    margin-right: 25px;
+    margin-bottom: 10px;
 }
 
 .jobbra {
     float: right;
-    padding-left: 20px;
+    margin-left: 25px;
+    margin-bottom: 10px;
 }
 
 .alsomargo {
@@ -62,7 +63,15 @@ img {
 
 .clear {
     clear: both;
+    width: 100%;
     margin-bottom: 100px;
+    display: flow-root;
+    box-sizing: border-box;
+}
+
+.clear > div {
+    overflow: hidden;
+    padding: 0 15px;
 }
 
 .right {
@@ -74,7 +83,7 @@ img {
     color: white;
     font-weight: bold;
     font-style: italic;
-    font-size: 25px;
+    font-size: 28px;
 }
 
 div div {
