@@ -20,10 +20,11 @@ p {
 }
 
 img {
-    width: 360px;
-    height: 230px;
+    height: 300px;
+    width: auto;
     object-fit: cover;
     border: 3px solid red;
+    border-radius: 15px;
 }
 
 .piros {
@@ -107,3 +108,15 @@ div div {
 a {
     color: white;
 }
+
+#lehetosegek {
+    font-size: 20px;
+    background-color: grey;
+    border: 5px solid black;
+    text-align: center;
+    border-radius: 15px;
+    width: 50%;
+    margin-top: 50px;
+    padding: 20px;
+}
+
